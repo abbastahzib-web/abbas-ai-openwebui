@@ -1,0 +1,14 @@
+/* Hide Home Activity feed */
+div:has(> div > #activity-heading):has(> ul[aria-labelledby="activity-heading"]) {
+  display: none !important;
+}
+div.mx-5:has(#activity-heading) {
+  min-height: 0 !important;
+}
+
+
+
+
+
+
+
