@@ -1,0 +1,9 @@
+.env
+*.pem
+*.key
+*.json
+!presets/*.json
+cloudflared/*.json
+data/
+uploads/
+webui.db*
